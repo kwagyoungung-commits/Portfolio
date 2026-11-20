@@ -1,0 +1,79 @@
+/* Consistent type scale and stronger contrast on every screen size. */
+:root{--ink:#172338;--muted:#3e4b5f;--blue:#344f70}
+body{font-size:1rem;color:var(--ink)}
+.header nav a{font-size:1rem;font-weight:700;color:#263a55}
+.brand b{font-weight:800}
+.brand>span{font-size:.875rem;color:var(--muted);letter-spacing:.06em}
+.eyebrow,.row-type,.gallery-heading{font-size:.875rem;font-weight:700;letter-spacing:.06em}
+.hero h1,.hero h1>span,.section-heading h2,.detail-intro h1{font-weight:800}
+.directory h2,.closing h2{font-weight:750}
+.row-copy h3,.story-block h2,.qualifications h3,.row-visual strong{font-weight:750}
+.intro{font-size:1.0625rem;color:#344258;line-height:1.9}
+.text-link{font-size:1rem;font-weight:700}
+.hero-photo figcaption span{font-size:.875rem;color:#f0f4fb}
+.hero-photo figcaption strong{font-size:1rem;font-weight:700;letter-spacing:.04em}
+.hero-photo i{color:#e0e9f7}
+.vertical-note{font-size:.875rem;color:#42536c;letter-spacing:.12em}
+.hero-bottom{font-size:.875rem;color:#42536c}
+.hero-bottom .scroll-hint{font-size:.875rem;letter-spacing:.06em}
+.light,.directory-links a span,.directory-links small,.directory-links i{color:#e1eaf7}
+.directory-links a span,.directory-links small{font-size:.875rem}
+.directory-links b{font-size:1.1875rem;font-weight:700}
+.section-heading>p,.row-copy p,.degree,.qualifications li{font-size:1rem;line-height:1.85}
+.row-copy p{color:#344258}
+.row-copy h3{font-size:1.5rem;line-height:1.5}
+.row-type,.row-number{color:#3e4e65}
+.row-number{font-size:.875rem;font-weight:600}
+.row-link{font-size:.875rem;font-weight:700}
+.row-visual small,.row-visual>span{font-size:.875rem;color:#364b67;letter-spacing:.025em}
+.row-visual strong{font-size:1.5rem}
+.qualifications li span{font-size:.875rem;font-weight:600}
+.closing-bottom p{font-size:1rem;color:#eef3fc;line-height:1.85}
+.footer{font-size:.875rem;color:#3e4b5f}
+.footer span{font-size:.875rem}
+.close-detail,.detail-footer button,.close-lightbox{font-size:.875rem;font-weight:700}
+.detail-lead{font-size:1.0625rem;color:#344258;line-height:1.9}
+.meta dt,.story-block .step{font-size:.875rem;font-weight:600;color:#3e4e65;letter-spacing:.06em}
+.meta dd{font-size:1rem;line-height:1.8}
+.story-block p,.story-block ul{font-size:1rem;line-height:1.95;color:#26364b}
+.story-block h2{font-size:1.5rem}
+.gallery figcaption,.gallery figcaption .zoom-note,#lightbox figcaption{font-size:.875rem;line-height:1.85}
+.gallery figcaption{color:#344258}
+.record-note{font-size:.9375rem;color:#344258;line-height:1.9}
+.detail-result small{font-size:.875rem;color:#edf3fd;font-weight:600;letter-spacing:.06em}
+.detail-result p{font-size:1rem;line-height:1.9}
+@media(max-width:1050px){.hero-photo strong{font-size:1rem}.vertical-note{right:-25px}}
+@media(max-width:720px){
+ .brand>span{font-size:.875rem;letter-spacing:0;padding-left:8px}
+ .header nav a{font-size:1rem}
+ .hero h1{font-weight:800}
+ .hero-photo{width:85%;padding-bottom:83px}
+ .hero-photo figcaption{left:18px;right:-8px;padding:16px}
+ .hero-photo figcaption span{font-size:.875rem;line-height:1.6}
+ .hero-photo figcaption strong{font-size:1rem}
+ .vertical-note{display:none}
+ .hero-bottom .scroll-hint{display:none}
+ .hero-bottom{font-size:.875rem;padding:20px 0 8px}
+ .directory-links b{font-size:1.1875rem}
+ .directory-links small{font-size:.875rem}
+ .directory-links a{grid-template-columns:28px 1fr auto;gap:10px}
+ .section-heading>p{font-size:1rem}
+ .activity-row{gap:10px;padding:28px 0}
+ .row-copy h3{font-size:1.375rem}
+ .row-copy p{font-size:1rem;line-height:1.9}
+ .row-type,.row-number,.row-link{font-size:.875rem}
+ .row-type{letter-spacing:0}
+ .row-visual{height:auto;min-height:172px;gap:16px}
+ .row-visual strong{font-size:1.375rem}
+ .degree,.qualifications li,.closing-bottom p{font-size:1rem}
+ .qualifications .eyebrow,.eyebrow{font-size:.875rem;letter-spacing:.04em}
+ .footer,.footer>a:first-child{font-size:.875rem}
+ .close-detail{font-size:.875rem;gap:10px}
+ .meta{grid-template-columns:1fr;gap:20px}
+ .meta dd{font-size:1rem}
+ .detail-lead{font-size:1.0625rem}
+ .story-block p,.story-block ul{font-size:1rem;line-height:1.95}
+ .story-block h2{font-size:1.375rem}
+ .detail-result p{font-size:1rem}
+ .detail-footer button{font-size:.875rem}
+}
