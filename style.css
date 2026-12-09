@@ -7,3 +7,11 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 
+
+/* Live result links (detail view) */
+.result-links{border-top:1px solid var(--line);margin-top:30px;padding-top:20px}
+.result-links small{display:block;font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--navy);margin-bottom:12px}
+.result-links a{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);background:var(--pale);padding:15px 18px;font-size:13px;font-weight:600;color:var(--navy);transition:background .2s,border-color .2s}
+.result-links a+a{margin-top:8px}
+.result-links a:hover{background:#e8eef6;border-color:var(--navy)}
+.result-links a span{font-size:15px;line-height:1;color:var(--navy)}

@@ -192,6 +192,12 @@ const activities = [
         "프로모션 안내 웹페이지"
       ]
     ],
+    "links": [
+      [
+        "프로모션 안내 웹페이지",
+        "https://kwagyoungung-commits.github.io/e-mart-river-web-pages/"
+      ]
+    ],
     "note": "교육용 가상 매장 실습입니다. 판매 수치는 과거 기록이며, 설문 응답은 구매 의향을 확인한 자료입니다."
   },
   {
@@ -455,7 +461,7 @@ let current=null,lastOpener=null;
 function openActivity(id){
  const a=activities.find(a=>a.id===id);if(!a)return;
  current=a;
- document.getElementById('detail-content').innerHTML=`<div class="detail-wrap"><div class="detail-intro"><p class="eyebrow">${categoryNames[a.category]} / ${a.type}</p><h1 id="detail-title">${a.title}</h1><p class="detail-lead">${a.lead}</p></div><dl class="meta"><div><dt>CONTEXT</dt><dd>${a.context}</dd></div><div><dt>MY ROLE</dt><dd>${a.role}</dd></div></dl><div class="detail-body"><div class="story">${a.sections.map((s,i)=>`<section class="story-block"><span class="step">${String(i+1).padStart(2,'0')} / ACTIVITY NOTE</span><h2>${s[0]}</h2><p>${s[1]}</p></section>`).join('')}</div><aside class="gallery" aria-label="활동 결과물과 기록">${a.gallery?`<div class="gallery-heading">RESULTS & RECORDS / 결과물</div>${a.gallery.map(([file,caption])=>`<figure><button data-zoom="${file}" data-caption="${escapeHTML(caption)}" aria-label="${escapeHTML(caption)} 확대"><img src="assets/${file}.webp" alt="${escapeHTML(caption)}"></button><figcaption>${caption}<span class="zoom-note">클릭하여 확대 ↗</span></figcaption></figure>`).join('')}`:''}<div class="detail-result"><small>WHAT REMAINS</small><p>${a.result}</p></div>${a.note?`<div class="record-note">${a.note}</div>`:''}</aside></div><div class="detail-footer"><button data-close>← ${categoryNames[a.category]} 목록으로</button><button data-next="${activities[(activities.indexOf(a)+1)%activities.length].id}">다음 활동 보기 →</button></div></div>`;
+ document.getElementById('detail-content').innerHTML=`<div class="detail-wrap"><div class="detail-intro"><p class="eyebrow">${categoryNames[a.category]} / ${a.type}</p><h1 id="detail-title">${a.title}</h1><p class="detail-lead">${a.lead}</p></div><dl class="meta"><div><dt>CONTEXT</dt><dd>${a.context}</dd></div><div><dt>MY ROLE</dt><dd>${a.role}</dd></div></dl><div class="detail-body"><div class="story">${a.sections.map((s,i)=>`<section class="story-block"><span class="step">${String(i+1).padStart(2,'0')} / ACTIVITY NOTE</span><h2>${s[0]}</h2><p>${s[1]}</p></section>`).join('')}</div><aside class="gallery" aria-label="활동 결과물과 기록">${a.gallery?`<div class="gallery-heading">RESULTS & RECORDS / 결과물</div>${a.gallery.map(([file,caption])=>`<figure><button data-zoom="${file}" data-caption="${escapeHTML(caption)}" aria-label="${escapeHTML(caption)} 확대"><img src="assets/${file}.webp" alt="${escapeHTML(caption)}"></button><figcaption>${caption}<span class="zoom-note">클릭하여 확대 ↗</span></figcaption></figure>`).join('')}`:''}${a.links?`<div class="result-links"><small>WEB / 웹에서 보기</small>${a.links.map(([label,href])=>`<a href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}<span aria-hidden="true">↗</span></a>`).join('')}</div>`:''}<div class="detail-result"><small>WHAT REMAINS</small><p>${a.result}</p></div>${a.note?`<div class="record-note">${a.note}</div>`:''}</aside></div><div class="detail-footer"><button data-close>← ${categoryNames[a.category]} 목록으로</button><button data-next="${activities[(activities.indexOf(a)+1)%activities.length].id}">다음 활동 보기 →</button></div></div>`;
  if(!detail.open)detail.showModal();
  detail.scrollTop=0;document.body.classList.add('modal-open');
  document.title=a.title.replace(/<br>/g,' ')+' | 곽영웅 포트폴리오';
